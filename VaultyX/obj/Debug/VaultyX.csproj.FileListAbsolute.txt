@@ -1,0 +1,16 @@
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\bin\Debug\VaultyX.exe.config
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\bin\Debug\VaultyX.exe
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\bin\Debug\VaultyX.pdb
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.Login.resources
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.Properties.Resources.resources
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.csproj.GenerateResource.cache
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.exe
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.pdb
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\bin\Debug\LiteDB.dll
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\bin\Debug\System.Buffers.dll
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\bin\Debug\LiteDB.xml
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\bin\Debug\System.Buffers.xml
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.exe.config
+C:\Users\User\Desktop\VaultyX\VaultyX\VaultyX\obj\Debug\VaultyX.csproj.Up2Date
